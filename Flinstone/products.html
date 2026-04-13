@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Flinstone</title>
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="assets/flinstone.png">
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- CSS -->
+<link rel="stylesheet" href="css/style.css">
+
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+</head>
+
+<body>
+
+<div id="preloader">
+  <div class="loader-logo">
+      <img src="assets\flinstone.png" alt="logo">
+  </div>
+</div><header class="navbar">
+
+  <!-- Logo -->
+  <div class="logo">
+    <a href="index.html">
+      <img src="assets\flinstone2.png" alt="Logo">
+    </a>
+  </div>
+
+  <!-- NAV LINKS -->
+  <nav class="nav-links" id="navLinks">
+
+  <!-- CLOSE BUTTON -->
+  <div class="menu-close" id="menuClose">✕</div>
+
+  <!-- <a href="index.html">Home</a> -->
+  <a href="products.html" class="active">Products</a>
+  <a href="services.html">Services</a>
+  <a href="about.html">About</a>
+  <a href="account.html">Account</a>
+  <a href="contact.html">Contact</a>
+
+  <button class="enquire-btn mobile-enquire open-slider">
+    Enquire Now →
+  </button>
+
+</nav>
+
+  <div class="nav-right">
+
+    <!-- Desktop Enquire -->
+    <button class="enquire-btn open-slider">
+      Enquire Now
+    </button>
+
+    <!-- Toggle -->
+    <div class="menu-toggle" id="menuToggle">
+      ☰
+    </div>
+
+  </div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="products-hero">
+  <div class="products-hero-inner">
+    <h1>
+      At Flinstone <br>
+      We Deliver in Seconds <br>
+      What Used to Take Weeks
+    </h1>
+
+    <p>
+      Our premium diamonds, gold, silver and sapphires are curated 
+      to represent timeless value, precision and refined wealth.
+    </p>
+  </div>
+</section>
+
+
+<!-- PRODUCTS -->
+
+<section class="purpose-section">
+
+<div class="bg-text">
+Curating the world’s 
+most resilient 
+modern intelligence.
+</div>
+
+<div class="cards-wrapper">
+
+  <!-- I -->
+  <div class="card" style="background-image:url('assets/gold.jpeg');">
+    <div class="number">I.</div>
+    <h2>Gold</h2>
+    <p>
+      Timeless gold bullion and trading assets trusted globally
+      as a stable store of wealth and financial security.
+    </p>
+  </div>
+
+  <!-- II -->
+  <div class="card" style="background-image:url('assets/silver.jpeg');">
+    <div class="number">II.</div>
+    <h2>Silver</h2>
+    <p>
+      High-liquidity silver commodities ideal for industrial
+      applications and diversified investment strategies.
+    </p>
+  </div>
+
+  <!-- III -->
+  <div class="card" style="background-image:url('assets/platinum.jpg');">
+    <div class="number">III.</div>
+    <h2>Platinum</h2>
+    <p>
+      One of the world’s most prestigious precious metals, prized for its strength and rarity.
+      Refined and supplied to the highest purity standards for both industrial and investment purposes.
+    </p>
+  </div>
+
+  <!-- IV -->
+  <div class="card" style="background-image:url('assets/palladium.jpg');">
+    <div class="number">IV.</div>
+    <h2>Palladium</h2>
+    <p>
+      A rare and highly valued precious metal widely used in advanced industries and investment markets.
+      Sourced with precision to ensure purity, reliability, and long-term value.
+    </p>
+  </div>
+
+  <!-- V -->
+  <div class="card" style="background-image:url('assets/diamond.jpeg');">
+    <div class="number">V.</div>
+    <h2>Diamond</h2>
+    <p>
+      Investment-grade certified diamonds offering unmatched brilliance,
+      superior clarity, and long-term asset value for luxury portfolios.
+    </p>
+  </div>
+
+  <!-- VI -->
+  <div class="card" style="background-image:url('assets/ruby.png');">
+    <div class="number">VI.</div>
+    <h2>Ruby</h2>
+    <p>
+      Rare rubies known for their intense crimson glow and remarkable durability.
+      Expertly selected and graded to ensure unmatched brilliance and premium value.
+    </p>
+  </div>
+
+  <!-- VII -->
+  <div class="card" style="background-image:url('assets/saphhire.jpeg');">
+    <div class="number">VII.</div>
+    <h2>Sapphire</h2>
+    <p>
+      Rare and exquisite sapphires known for deep royal blue brilliance,
+      carefully sourced and precision graded for exclusivity.
+    </p>
+  </div>
+
+  <!-- VIII -->
+  <div class="card" style="background-image:url('assets/emerald.jpg');">
+    <div class="number">VIII.</div>
+    <h2>Emerald</h2>
+    <p>
+      Exquisite emeralds celebrated for their rich green depth and timeless elegance.
+      Responsibly sourced and precision graded for exceptional quality and rarity.
+    </p>
+  </div>
+
+  <!-- IX -->
+  <div class="card" style="background-image:url('assets/topaz.jpg');">
+    <div class="number">IX.</div>
+    <h2>Topaz</h2>
+    <p>
+      Brilliant topaz gemstones admired for their vibrant clarity and radiant hues.
+      Carefully sourced and graded to meet the highest standards of brilliance and authenticity.
+    </p>
+  </div>
+
+</div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+
+  <div class="footer-top">
+
+    <!-- LEFT BRAND -->
+    <div class="footer-brand">
+      <h2>FZCO</h2>
+      <p>
+        Join us in our journey to uphold the legacy of gold 
+        as the ultimate symbol of wealth and security.
+      </p>
+    </div>
+
+    <!-- DISCOVER -->
+    <div class="footer-col">
+      <h4>Discover</h4>
+      <a href="index.html">Home</a>
+      <a href="products.html">Product</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="account.html">Account</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-col">
+      <h4>Contacts</h4>
+      <p>
+        Unit No.2606, The Dome Tower, Cluster 'N', Al Thanyah Fifth,<br>
+        Jumeirah Lake Towers,<br> 
+        Dubai, UAE
+      </p>
+      <p>info@flinstonetrading.com</p>
+    </div>
+
+    <!-- SOCIALS -->
+    <div class="footer-col">
+      <h4>Socials</h4>
+      <a href="#">LinkedIn</a>
+      <a href="#">Instagram</a>
+      <a href="#">Twitter</a>
+    </div>
+
+  </div>
+
+
+  <!-- FOOTER BOTTOM -->
+  <div class="footer-bottom">
+
+    <div class="footer-policies">
+      <a href="#">Cookie Policy</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+
+    <div class="footer-copy">
+      @FLINSTONE2026
+    </div>
+
+  </div>
+
+
+  <!-- BIG TYPO SECTION -->
+  <!-- <div class="footer-big-text">
+    <span>F</span>
+    <span>L</span>
+    <span>I</span>
+    <span>N</span>
+    <span>S</span>
+    <span>T</span>
+    <span>O</span>
+    <span>N</span>
+    <span>E</span>
+  </div> -->
+
+</footer>
+    
+<!-- JS -->
+<script src="js/script1.js"></script>
+<!-- ================= CONTACT SLIDER ================= -->
+<div class="contact-overlay"></div>
+
+<div class="contact-panel">
+
+  <div class="close-btn">&times;</div>
+
+  <div class="contact-wrapper">
+
+    <div class="contact-left">
+      <h1>Let’s Talk</h1>
+      <p>
+        Get in touch to see how Flinstone can transform your
+        processes and improve efficiency.
+      </p>
+    </div>
+
+    <div class="contact-right">
+      <h2>Fill the form below</h2>
+
+      <form id="contact-form">
+
+        <div class="row">
+          <input type="text" name="name" placeholder="Name" required>
+          <input type="email" name="email" placeholder="Email" required>
+        </div>
+
+        <input type="text" name="company" placeholder="Company">
+
+        <!-- <div class="form-bottom">
+          <label class="checkbox">
+            <input type="checkbox" required>
+            I agree to the processing of my personal data and the Privacy Policy
+          </label> -->
+
+          <div class="submit-wrapper">
+            <button class="submit-btn">Submit</button>
+          </div>
+        </div>
+
+      </form>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>

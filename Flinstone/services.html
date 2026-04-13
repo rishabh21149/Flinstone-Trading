@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Flinstone</title>
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="assets/flinstone.png">
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- CSS -->
+<link rel="stylesheet" href="css/style.css">
+
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+</head>
+
+<body>
+
+<div id="preloader">
+  <div class="loader-logo">
+      <img src="assets\flinstone.png" alt="logo">
+  </div>
+</div>
+<header class="navbar">
+
+  <!-- Logo -->
+  <div class="logo">
+    <a href="index.html">
+      <img src="assets\flinstone2.png" alt="Logo">
+    </a>
+  </div>
+
+  <!-- NAV LINKS -->
+  <nav class="nav-links" id="navLinks">
+
+  <!-- CLOSE BUTTON -->
+  <div class="menu-close" id="menuClose">✕</div>
+
+  <!-- <a href="index.html">Home</a> -->
+  <a href="products.html">Products</a>
+  <a href="services.html" class="active">Services</a>
+  <a href="about.html">About</a>
+  <a href="account.html">Account</a>
+  <a href="contact.html">Contact</a>
+
+  <button class="enquire-btn mobile-enquire open-slider">
+    Enquire Now →
+  </button>
+
+</nav>
+
+  <div class="nav-right">
+
+    <!-- Desktop Enquire -->
+    <button class="enquire-btn open-slider">
+      Enquire Now
+    </button>
+
+    <!-- Toggle -->
+    <div class="menu-toggle" id="menuToggle">
+      ☰
+    </div>
+
+  </div>
+
+</header>
+
+<!-- <section class="services-intro">
+
+  <div class="intro-content">
+    
+    <div class="intro-left">
+      <h1>
+        Our Services<br>
+        <span>Get full details about our top services. Scroll to explore!!</span>
+      </h1>
+    </div>
+
+    <div class="intro-right">
+      <p>
+        Flinstone transforms fragmented data into a single source of truth,
+        solving complex data challenges with speed, intelligence, and automation.
+      </p>
+    </div>
+
+  </div>
+
+</section> -->
+
+<section class="service-hero">
+  <div class="service-hero-inner">
+    <h1>
+      Where technical discipline<br>meets high-value asset trading
+    </h1>
+    <p>
+       Our suite of services integrates institutional-grade analytics with a human-centric approach, providing a sophisticated gateway to global liquidity and secure asset management.
+    </p>
+  </div>
+</section>
+
+<section class="stack-section">
+  <div class="stack-wrapper">
+
+    <!-- CARD 1 -->
+    <div class="stack-card">
+      <div class="card-content">
+        <div class="left">
+          <h2>Global Market Access</h2>
+          <p>
+            We provide direct gateways to the world’s most liquid precious metal hubs. By integrating live exchange data with institutional execution desks, we remove the barriers between your capital and the global gold spot markets.
+          </p>
+        </div>
+
+        <div class="right">
+          <div class="feature">
+            <h3>Real-time Price Discovery</h3>
+            <p>No delays or manual price adjustments. Access pure market rates instantly.</p>
+          </div>
+          <hr>
+          <div class="feature">
+            <h3>Direct Exchange Integration</h3>
+            <p>Connect, trade, and settle within seconds across major international bullion centers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="stack-card">
+      <div class="card-content">
+        <div class="left">
+          <h2>Strategic Execution</h2>
+          <p>
+            Our trading infrastructure is built for precision and speed. We process complex physical and digital orders at scale, streamlining your trade pipeline and ensuring absolute pricing transparency from start to finish.
+          </p>
+        </div>
+
+        <div class="right">
+          <div class="feature">
+            <h3>Instant Order Matching</h3>
+            <p>Eliminate fragmented workflows with automated, high-frequency execution engines.</p>
+          </div>
+          <hr>
+          <div class="feature">
+            <h3>Verified Settlement</h3>
+            <p>Upload, validate, and finalize your transactions with institutional-grade security.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="stack-card">
+      <div class="card-content">
+        <div class="left">
+          <h2>Institutional Liquidity</h2>
+          <p>
+            Ensure your portfolio remains agile with deep liquidity pools. We facilitate large-scale physical movements and digital conversions without compromising market stability or price integrity.
+          </p>
+        </div>
+
+        <div class="right">
+          <div class="feature">
+            <h3>Frictionless Liquidity</h3>
+            <p>Seamlessly transition between physical holdings and digital assets with zero downtime.</p>
+          </div>
+          <hr>
+          <div class="feature">
+            <h3>Scalable Volume</h3>
+            <p>Optimized for high-net-worth and institutional requirements with no volume-based delays.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="stack-card">
+      <div class="card-content">
+        <div class="left">
+          <h2>Logistical Excellence</h2>
+          <p>
+            Beyond the trade, we manage the full lifecycle of your physical assets. From secure DMCC-regulated vaulting to global insured transport, we provide a robust framework for asset safety.
+          </p>
+        </div>
+
+        <div class="right">
+          <div class="feature">
+            <h3>Integrated Compliance</h3>
+            <p>Automated KYC and AML checks ensure every transaction meets global regulatory standards.</p>
+          </div>
+          <hr>
+          <div class="feature">
+            <h3>Secure Chain of Custody</h3>
+            <p>Real-time tracking and verification for every gram of gold from refinery to vault.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 5 -->
+    <!-- <div class="stack-card">
+      <div class="card-content">
+        <div class="left">
+          <h2>Reporting</h2>
+          <p>
+            Deliver real-time dashboards and customizable reports
+            that empower stakeholders with actionable visibility.
+          </p>
+        </div>
+
+        <div class="right">
+          <div class="feature">
+            <h3>Live dashboards</h3>
+            <p>Access metrics and KPIs with real-time updates.</p>
+          </div>
+          <hr>
+          <div class="feature">
+            <h3>Custom exports</h3>
+            <p>Generate tailored reports for teams and regulators.</p>
+          </div>
+        </div>
+      </div>
+    </div> -->
+
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+
+  <div class="footer-top">
+
+    <!-- LEFT BRAND -->
+    <div class="footer-brand">
+      <h2>FZCO</h2>
+      <p>
+        Join us in our journey to uphold the legacy of gold 
+        as the ultimate symbol of wealth and security.
+      </p>
+    </div>
+
+    <!-- DISCOVER -->
+    <div class="footer-col">
+      <h4>Discover</h4>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="account.html">Account</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-col">
+      <h4>Contacts</h4>
+      <p>
+        Unit No.2606, The Dome Tower, Cluster 'N', Al Thanyah Fifth,<br>
+        Jumeirah Lake Towers,<br> 
+        Dubai, UAE
+      </p>
+      <p>info@flinstonetrading.com</p>
+    </div>
+
+    <!-- SOCIALS -->
+    <div class="footer-col">
+      <h4>Socials</h4>
+      <a href="#">LinkedIn</a>
+      <a href="#">Instagram</a>
+      <a href="#">Twitter</a>
+    </div>
+
+  </div>
+
+
+  <!-- FOOTER BOTTOM -->
+  <div class="footer-bottom">
+
+    <div class="footer-policies">
+      <a href="#">Cookie Policy</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+
+    <div class="footer-copy">
+      @FLINSTONE2026
+    </div>
+
+  </div>
+
+
+  <!-- BIG TYPO SECTION -->
+  <!-- <div class="footer-big-text">
+    <span>F</span>
+    <span>L</span>
+    <span>I</span>
+    <span>N</span>
+    <span>S</span>
+    <span>T</span>
+    <span>O</span>
+    <span>N</span>
+    <span>E</span>
+  </div> -->
+
+</footer>
+    
+<!-- JS -->
+<script src="js/script2.js"></script>
+<!-- ================= CONTACT SLIDER ================= -->
+<div class="contact-overlay"></div>
+
+<div class="contact-panel">
+
+  <div class="close-btn">&times;</div>
+
+  <div class="contact-wrapper">
+
+    <div class="contact-left">
+      <h1>Let’s Talk</h1>
+      <p>
+        Get in touch to see how Flinstone can transform your
+        processes and improve efficiency.
+      </p>
+    </div>
+
+    <div class="contact-right">
+      <h2>Fill the form below</h2>
+
+      <form id="contact-form">
+
+        <div class="row">
+          <input type="text" name="name" placeholder="Name" required>
+          <input type="email" name="email" placeholder="Email" required>
+        </div>
+
+        <input type="text" name="company" placeholder="Company">
+
+        <!-- <div class="form-bottom">
+          <label class="checkbox">
+            <input type="checkbox" required>
+            I agree to the processing of my personal data and the Privacy Policy
+          </label> -->
+
+          <div class="submit-wrapper">
+            <button class="submit-btn">Submit</button>
+          </div>
+        </div>
+
+      </form>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
